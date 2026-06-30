@@ -1,0 +1,7 @@
+#EXTM3U
+# ألصق هنا القائمة التي أرسلتها كاملة إذا أردت جميع القنوات.
+# المثال:
+#EXTINF:-1,beINSports-fr1
+http://iptv.am000.tv:8000/live/add17/add17/16.ts
+#EXTINF:-1,beINSports-fr2
+http://iptv.am000.tv:8000/live/add17/add17/17.ts
